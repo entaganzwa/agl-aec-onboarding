@@ -14,6 +14,7 @@ Visited-section progress and the personal reading checklist are stored in the br
 - `css/styles.css` — AGL-inspired responsive visual system and accessible interaction states.
 - `js/main.js` — navigation, search, progress persistence, checklist persistence and knowledge-check behaviour.
 - `assets/images/` — optimized visual assets extracted from the AGL Corporate PowerPoint template supplied in the workspace.
+- `assets/audio/` — synthetic narration of Vincent GALINDO's written welcome message; it is not a recording or imitation of his voice.
 
 ## Content and review notes
 
