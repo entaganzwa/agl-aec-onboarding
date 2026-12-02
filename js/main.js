@@ -86,10 +86,10 @@
     const index = sectionIds.indexOf(id);
     document.getElementById("chapter-position").textContent =
       index >= 0 ? `Topic ${index + 1} of ${sectionIds.length}` : pageTitles[id];
-    const sequentialPages = [...sectionIds, "aec", "resources"];
+    const sequentialPages = [...sectionIds, "aec"];
     const sequenceIndex = sequentialPages.indexOf(id);
     document.getElementById("previous-section").disabled = id === "home" || sequenceIndex <= 0;
-    document.getElementById("next-section").disabled = id === "home" || sequenceIndex < 0 || sequenceIndex === sequentialPages.length - 1;
+    document.getElementById("next-section").disabled = id !== "home" && (sequenceIndex < 0 || sequenceIndex === sequentialPages.length - 1);
     if (sectionIds.includes(id)) {
       state.visited.add(id);
       writeStored(storageKeys.visited, [...state.visited]);
@@ -190,14 +190,18 @@
   });
 
   document.getElementById("previous-section").addEventListener("click", () => {
-    const sequentialPages = [...sectionIds, "aec", "resources"];
+    const sequentialPages = [...sectionIds, "aec"];
     const id = window.location.hash.slice(1) || "home";
     const index = sequentialPages.indexOf(id);
     if (index > 0) navigate(sequentialPages[index - 1]);
   });
   document.getElementById("next-section").addEventListener("click", () => {
-    const sequentialPages = [...sectionIds, "aec", "resources"];
     const id = window.location.hash.slice(1);
+    const sequentialPages = [...sectionIds, "aec"];
+    if (!id) {
+      navigate(sequentialPages[0]);
+      return;
+    }
     const index = sequentialPages.indexOf(id);
     if (index >= 0 && index < sequentialPages.length - 1) navigate(sequentialPages[index + 1]);
   });
