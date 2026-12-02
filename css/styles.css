@@ -350,12 +350,19 @@ kbd { flex: 0 0 auto; padding: 1px 5px; border: 1px solid #dfe4e8; border-radius
 .aec-value-card[open] .aec-plus, .aec-service-card[open] .aec-plus { transform: rotate(45deg); }
 .aec-service-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .aec-service-card { align-self: start; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: white; }
-.aec-service-card summary { display: grid; grid-template-columns: 43px 1fr 18px; align-items: center; min-height: 78px; gap: 11px; padding: 13px 15px; list-style: none; cursor: pointer; }
-.aec-service-card summary::-webkit-details-marker { display: none; }
+.aec-service-card > summary { display: grid; grid-template-columns: 43px 1fr 18px; align-items: center; min-height: 78px; gap: 11px; padding: 13px 15px; list-style: none; cursor: pointer; }
+.aec-service-card > summary::-webkit-details-marker { display: none; }
 .aec-service-icon { display: grid; width: 43px; height: 43px; place-items: center; border-radius: 50%; color: var(--teal); background: #eaf1f3; font-size: 11px; font-weight: 750; }
-.aec-service-card summary strong { color: var(--navy); font-size: 15px; }
+.aec-service-card > summary strong { color: var(--navy); font-size: 15px; }
 .aec-service-card > div { padding: 0 16px 17px 69px; }
 .aec-service-card p { margin: 0 0 8px; color: #53636d; font-size: 13px; }
+.aec-service-subdetail { margin-top: 9px; border-top: 1px solid var(--line); }
+.aec-service-subdetail > summary { padding: 9px 0 3px; color: var(--navy); font-size: 13px; font-weight: 700; list-style: none; cursor: pointer; }
+.aec-service-subdetail > summary::-webkit-details-marker { display: none; }
+.aec-service-subdetail > summary::after { float: right; color: var(--teal); content: "+"; font-size: 17px; font-weight: 400; }
+.aec-service-subdetail[open] > summary::after { content: "−"; }
+.aec-service-subdetail ul { margin: 7px 0 10px; padding-left: 19px; color: #53636d; font-size: 13px; }
+.aec-service-subdetail li { margin: 4px 0; padding-left: 2px; }
 .aec-gallery { display: grid; grid-template-columns: 1.2fr .8fr; grid-template-rows: repeat(2, 210px); gap: 12px; }
 .aec-gallery figure { overflow: hidden; margin: 0; border-radius: 8px; background: white; box-shadow: 0 8px 24px rgba(13,37,55,.06); }
 .aec-gallery-feature { grid-row: 1 / 3; }
