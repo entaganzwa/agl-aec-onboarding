@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d43">
+  <meta name="description" content="An interactive introduction to AGL Expertise Center and Africa Global Logistics.">
+  <title>Welcome to AGL | Employee Onboarding</title>
+  <link rel="icon" href="assets/images/agl-logo.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="mobile-header">
+    <button class="brand-button" type="button" data-page="home" aria-label="AGL onboarding home">
+      <img src="assets/images/agl-logo.png" alt="AGL Africa Global Logistics">
+    </button>
+    <button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+      <span class="sr-only">Toggle section menu</span><span aria-hidden="true">☰</span>
+    </button>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" id="primary-navigation" aria-label="Onboarding navigation">
+      <div class="sidebar-brand">
+        <button class="brand-button" type="button" data-page="home" aria-label="AGL onboarding home">
+          <img src="assets/images/agl-logo.png" alt="AGL Africa Global Logistics">
+        </button>
+        <span class="brand-caption">EXPERTISE CENTER</span>
+      </div>
+
+      <div class="journey-progress" aria-label="Booklet reading progress">
+        <div class="progress-label">
+          <span>Your journey</span>
+          <span id="progress-count">0 / 9</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Section 1 topics visited" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0">
+          <span id="progress-fill"></span>
+        </div>
+        <p id="progress-message">Your progress is saved on this device.</p>
+      </div>
+
+      <nav class="section-nav" aria-label="Booklet sections">
+        <button class="nav-link nav-home" type="button" data-page="home" aria-current="page">
+          <span class="nav-index">⌂</span><span>Welcome</span>
+        </button>
+        <p class="nav-group-label">THE BOOKLET</p>
+        <button class="nav-link" type="button" data-page="section-1"><span class="nav-index">01</span><span>Welcome remarks</span></button>
+        <button class="nav-link" type="button" data-page="section-2"><span class="nav-index">02</span><span>Mission &amp; vision</span></button>
+        <button class="nav-link" type="button" data-page="section-3"><span class="nav-index">03</span><span>Our history</span></button>
+        <button class="nav-link" type="button" data-page="section-4"><span class="nav-index">04</span><span>Within MSC</span></button>
+        <button class="nav-link" type="button" data-page="section-5"><span class="nav-index">05</span><span>Solutions &amp; network</span></button>
+        <button class="nav-link" type="button" data-page="section-6"><span class="nav-index">06</span><span>Our values</span></button>
+        <button class="nav-link" type="button" data-page="section-7"><span class="nav-index">07</span><span>What makes us different</span></button>
+        <button class="nav-link" type="button" data-page="section-8"><span class="nav-index">08</span><span>Key people</span></button>
+        <button class="nav-link" type="button" data-page="section-9"><span class="nav-index">09</span><span>Knowledge check</span></button>
+        <button class="nav-link" type="button" data-page="aec"><span class="nav-index">AEC</span><span>Expertise Center Kigali</span></button>
+        <p class="nav-group-label nav-group-spaced">QUICK ACCESS</p>
+        <button class="nav-link" type="button" data-page="resources"><span class="nav-index">↗</span><span>Resource centre</span></button>
+      </nav>
+      <p class="sidebar-footer">A warm welcome. A shared journey.</p>
+    </aside>
+
+    <main id="main-content" class="main-content" tabindex="-1">
+      <div class="topbar">
+        <div class="breadcrumbs"><span>AGL Expertise Center</span><span aria-hidden="true">/</span><span id="breadcrumb-current">Welcome</span></div>
+        <label class="search-box">
+          <span class="search-symbol" aria-hidden="true">⌕</span>
+          <span class="sr-only">Search this booklet</span>
+          <input id="booklet-search" type="search" placeholder="Search this booklet..." autocomplete="off">
+          <kbd>Ctrl K</kbd>
+        </label>
+      </div>
+      <div id="search-results" class="search-results" aria-live="polite" hidden></div>
+      <p id="storage-notice" class="storage-notice" role="status" hidden></p>
+
+      <section class="page welcome-page" id="home" aria-labelledby="welcome-title">
+        <div class="hero">
+          <img class="hero-photo" src="assets/images/hero-port.jpg" alt="An aerial view of a working port and its container terminal">
+          <div class="hero-shade"></div>
+          <div class="hero-copy">
+            <p class="eyebrow hero-eyebrow">YOUR JOURNEY STARTS HERE</p>
+            <p class="hero-kicker">AGL EXPERTISE CENTER</p>
+            <h1 id="welcome-title">Welcome to AGL.</h1>
+            <p class="hero-lede">A new chapter. A shared mission. A continent on the move.</p>
+            <button class="button button-gold" type="button" data-page="section-1">Start your onboarding journey <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="hero-note"><span class="hero-note-dot"></span> One team, across Africa and beyond</div>
+        </div>
+
+        <div class="welcome-intro content-width">
+          <div>
+            <p class="eyebrow">A NOTE FOR YOU</p>
+            <h2>Make yourself at home.</h2>
+          </div>
+          <p>This booklet is your introduction to Africa Global Logistics: our story, our purpose, our values and the people who help lead our work. Take a few minutes to explore each chapter, follow the journey at your own pace, and return whenever you need a refresher.</p>
+        </div>
+
+        <div class="home-grid content-width">
+          <section class="card reading-card" aria-labelledby="reading-title">
+            <div class="card-heading">
+              <div><p class="eyebrow">A LITTLE AT A TIME</p><h2 id="reading-title">Your reading checklist</h2></div>
+              <span class="card-icon" aria-hidden="true">✓</span>
+            </div>
+            <p class="muted">A personal guide to exploring this booklet, not an official HR or operational checklist.</p>
+            <div class="checklist" id="reading-checklist">
+              <label class="check-row"><input type="checkbox" data-check="read-welcome"><span>Read the welcome message</span></label>
+              <label class="check-row"><input type="checkbox" data-check="learn-mission"><span>Explore AGL's mission and vision</span></label>
+              <label class="check-row"><input type="checkbox" data-check="trace-history"><span>Trace the milestones in AGL's history</span></label>
+              <label class="check-row"><input type="checkbox" data-check="discover-msc"><span>Discover AGL's connection to MSC</span></label>
+              <label class="check-row"><input type="checkbox" data-check="explore-solutions"><span>Browse the solutions and network</span></label>
+              <label class="check-row"><input type="checkbox" data-check="reflect-values"><span>Reflect on the four AGL values</span></label>
+              <label class="check-row"><input type="checkbox" data-check="meet-leaders"><span>Review the leadership directory</span></label>
+              <label class="check-row"><input type="checkbox" data-check="take-check"><span>Try the knowledge check</span></label>
+            </div>
+            <p class="saved-note">Your checklist is saved on this device.</p>
+          </section>
+
+          <section class="card explore-card" aria-labelledby="explore-title">
+            <p class="eyebrow">NINE CHAPTERS</p>
+            <h2 id="explore-title">Get to know AGL</h2>
+            <p>From our roots in 1927 to the work we do today, explore the ideas and facts that shape our shared story.</p>
+            <button class="text-button" type="button" data-page="section-2">Explore the booklet <span aria-hidden="true">→</span></button>
+            <div class="mini-chapters" aria-label="Booklet chapter overview">
+              <span>Our story</span><span>Our work</span><span>Our people</span>
+            </div>
+          </section>
+        </div>
+
+        <aside class="mapping-note content-width">
+          <span class="mapping-mark" aria-hidden="true">i</span>
+          <p><strong>Scope:</strong> This experience covers Section 1, “Welcome to Africa Global Logistics (AGL),” and the AGL Expertise Center Kigali page for Section 2. Section 3 (Onboarding Pathway) remains outside this update.</p>
+        </aside>
+        <div class="page-footer content-width"><span>AFRICA GLOBAL LOGISTICS</span><span>Welcome aboard.</span></div>
+      </section>
+
+      <article class="page chapter-page" id="section-1" aria-labelledby="section-1-title" hidden tabindex="-1">
+        <div class="chapter-hero compact-hero">
+          <img src="assets/images/agl-team.jpg" alt="Colleagues working together around a table">
+          <div class="chapter-hero-shade"></div>
+          <div class="chapter-hero-copy"><p class="eyebrow light-eyebrow">TOPIC 01 · A NOTE FROM OUR LEADERSHIP</p><h1 id="section-1-title">Welcome to AGL</h1><p>We are delighted to welcome you to the AGL family.</p></div>
+        </div>
+        <div class="chapter-body">
+          <div class="media-note">
+            <span class="media-note-icon" aria-hidden="true">V</span>
+            <div><strong>Welcome message from Vincent G.</strong><p>The mapping calls for a short video. No approved video file was supplied, so Vincent GALINDO's written welcome is presented here instead.</p></div>
+            <span class="availability-tag">VIDEO NOT PROVIDED</span>
+          </div>
+          <div class="letter-meta"><span>Dear Colleague,</span><span>Vincent GALINDO · Group Human Resources Director</span></div>
+          <div class="letter-body">
+            <p>Welcome to Africa Global Logistics (AGL)! You are joining a committed, dynamic company that is resolutely focused on the future and plays a central role in Africa's transformation.</p>
+            <p>Our mission is ambitious: to be a leading logistics and transportation company in Africa, supporting the development of African territories by providing innovative, sustainable, and inclusive logistics solutions and contributing to Africa's sustainable growth.</p>
+            <p>By joining AGL, you become an active participant in this transformation alongside passionate, committed, agile, and supportive men and women.</p>
+            <p>Our corporate culture is built on four fundamental values that should serve as your compass and guide your actions every day:</p>
+          </div>
+          <div class="value-grid welcome-values">
+            <div class="value-card"><span class="value-index">01</span><h2>Humility</h2><p>Listen carefully to our environment. Be exemplary inside and outside the workplace, and embody humility and respect in line with AGL's Code of Ethics. Value listening, kindness and respect for everyone.</p></div>
+            <div class="value-card"><span class="value-index">02</span><h2>Passion for Entrepreneurship</h2><p>AGL was built by dedicated and committed people. We innovate, build and invest in the development of the transportation and logistics industry we are passionate about.</p></div>
+            <div class="value-card"><span class="value-index">03</span><h2>Agility</h2><p>Adapt our responses to the challenges faced by customers and partners. Seek innovative solutions to change while respecting safety and the environment, and earn their trust.</p></div>
+            <div class="value-card"><span class="value-index">04</span><h2>Solidarity</h2><p>Unite our diverse teams through pride and belonging. Support employee fulfillment, share value with surrounding communities, and support the countries where we work.</p></div>
+          </div>
+          <div class="letter-body letter-close">
+            <p>These values are reflected in our HR practices, business projects, and daily interactions. They form the foundation of our identity and the driving force behind our success.</p>
+            <p>We wish you a rewarding and successful integration journey. Feel free to embrace our culture, ask questions, and actively contribute to our shared mission.</p>
+            <p>Once again, welcome to AGL!</p>
+            <p class="signature">Kind regards,<br><strong>Vincent GALINDO</strong><br>Group Human Resources Director</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="page chapter-page" id="section-2" aria-labelledby="section-2-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">TOPIC 02 · OUR PURPOSE</p><h1 id="section-2-title">Our mission &amp; vision</h1>
+          <p>Discover the role AGL plays in connecting businesses, communities and territories across Africa.</p>
+        </div>
+        <div class="chapter-body">
+          <p class="flashcard-instruction">Explore the cards for the source wording. A separate vision statement was not provided in Section I.</p>
+          <div class="definition-flashcards">
+            <details class="definition-card"><summary><span class="definition-number">01</span><span><strong>Our mission</strong><small>What AGL aims to contribute</small></span><span class="detail-plus" aria-hidden="true">+</span></summary><p>To be a leading logistics and transportation company in Africa, supporting the development of African territories by providing innovative, sustainable, and inclusive logistics solutions and contributing to Africa's sustainable growth.</p></details>
+            <details class="definition-card"><summary><span class="definition-number">02</span><span><strong>Our group</strong><small>Who we are</small></span><span class="detail-plus" aria-hidden="true">+</span></summary><p>AGL is Africa's leading multimodal logistics operator, operating in port, logistics, maritime, and rail activities. The source booklet states over 24,000 employees across 51 countries.</p></details>
+            <details class="definition-card definition-card-gap"><summary><span class="definition-number">03</span><span><strong>Our vision</strong><small>Approved wording needed</small></span><span class="detail-plus" aria-hidden="true">+</span></summary><p>The source booklet does not provide a separate vision statement. Add the approved statement here when confirmed by the content owner.</p></details>
+          </div>
+          <div class="chapter-split">
+            <div class="split-copy"><p class="eyebrow">OUR PURPOSE IN PRACTICE</p><h2>Supporting the development of African territories.</h2><p>AGL provides customized and innovative logistics solutions that contribute sustainably to Africa's development.</p><p class="source-caption">Figures are reproduced from the source booklet.</p></div>
+            <figure class="image-card"><img src="assets/images/logistics-colleague.jpg" alt="AGL colleague in safety equipment at a logistics site"><figcaption>People and expertise at the heart of logistics.</figcaption></figure>
+          </div>
+          <div class="callout"><strong>Our vision in action</strong><span>Supporting African development with logistics solutions that are innovative, sustainable and inclusive.</span></div>
+        </div>
+      </article>
+
+      <article class="page chapter-page" id="section-3" aria-labelledby="section-3-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">TOPIC 03 · OUR STORY</p><h1 id="section-3-title">A journey built over time</h1>
+          <p>Explore the milestones in the history of the organizations that became Africa Global Logistics.</p>
+        </div>
+        <div class="chapter-body">
+          <div class="history-banner"><img src="assets/images/rail-freight.jpg" alt="Freight train crossing a rural landscape"><p>From early transport and port organizations to today's Africa Global Logistics.</p></div>
+          <div class="timeline-toolbar"><p>Select a year to reveal its milestone.</p><div class="toolbar-actions"><button class="small-button" type="button" data-expand="history-timeline">Expand all</button><button class="small-button" type="button" data-collapse="history-timeline">Collapse all</button></div></div>
+          <div class="timeline" id="history-timeline">
+            <details class="timeline-entry" open><summary><span class="timeline-year">1927</span><span class="timeline-dot"></span><span class="timeline-title">The beginnings</span><span class="timeline-chevron" aria-hidden="true">+</span></summary><p>Creation of SCAC (Société Commerciale d'Affrètements et de Commissions) and SOCOPAO (Société Commerciale des Ports Africains) in Senegal.</p></details>
+            <details class="timeline-entry"><summary><span class="timeline-year">1986</span><span class="timeline-dot"></span><span class="timeline-title">SCAC and SOCOPAO acquired</span><span class="timeline-chevron" aria-hidden="true">+</span></summary><p>Bolloré Group acquires SCAC and SOCOPAO from Suez.</p></details>
+            <details class="timeline-entry"><summary><span class="timeline-year">1991</span><span class="timeline-dot"></span><span class="timeline-title">Delmas joins the story</span><span class="timeline-chevron" aria-hidden="true">+</span></summary><p>Bolloré acquires Delmas, a transport company.</p></details>
+            <details class="timeline-entry"><summary><span class="timeline-year">1993</span><span class="timeline-dot"></span><span class="timeline-title">Creation of SDV</span><span class="timeline-chevron" aria-hidden="true">+</span></summary><p>SCAC, SOCOPAO, and Delmas merge to create SDV.</p></details>
+            <details class="timeline-entry"><summary><span class="timeline-year">1998</span><span class="timeline-dot"></span><span class="timeline-title">SAGA acquisition</span><span class="timeline-chevron" aria-hidden="true">+</span></summary><p>Acquisition of SAGA and its subsidiaries specializing in maritime transport, air freight, logistics, and industrial projects.</p></details>
+            <details class="timeline-entry"><summary><span class="timeline-year">2008</span><span class="timeline-dot"></span><span class="timeline-title">A new brand</span><span class="timeline-chevron" aria-hidden="true">+</span></summary><p>Creation of the "Bolloré Africa Logistics" brand.</p></details>
+            <details class="timeline-entry"><summary><span class="timeline-year">2022</span><span class="timeline-dot"></span><span class="timeline-title">Part of MSC Group</span><span class="timeline-chevron" aria-hidden="true">+</span></summary><p>Bolloré transfers Bolloré Africa Logistics to MSC Group.</p></details>
+            <details class="timeline-entry"><summary><span class="timeline-year">2023</span><span class="timeline-dot"></span><span class="timeline-title">Africa Global Logistics</span><span class="timeline-chevron" aria-hidden="true">+</span></summary><p>Creation of "Africa Global Logistics (AGL)."</p></details>
+          </div>
+        </div>
+      </article>
+
+      <article class="page chapter-page" id="section-4" aria-labelledby="section-4-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">TOPIC 04 · OUR GROUP</p><h1 id="section-4-title">AGL within MSC</h1>
+          <p>AGL has been part of the MSC Group since 2022.</p>
+        </div>
+        <div class="chapter-body">
+          <div class="msc-intro"><div><p class="eyebrow">A GLOBAL SHIPPING GROUP</p><h2>Mediterranean Shipping Company</h2><p>MSC, headquartered in Geneva, is described in the source booklet as the world's leading shipping company.</p></div><img src="assets/images/hero-port.jpg" alt="Container ships and port operations"></div>
+          <div class="stat-grid msc-stats" aria-label="MSC figures presented in the source booklet">
+            <div class="stat-card"><strong>155</strong><span>countries</span></div><div class="stat-card"><strong>675</strong><span>offices</span></div>
+            <div class="stat-card"><strong>200,000</strong><span>employees</span></div><div class="stat-card"><strong>+1,000</strong><span>vessels</span></div>
+            <div class="stat-card"><strong>5</strong><span>aircraft</span></div><div class="stat-card"><strong>520</strong><span>ports of call</span></div>
+            <div class="stat-card"><strong>300</strong><span>trade routes</span></div><div class="stat-card"><strong>30 million</strong><span>TEUs transported annually</span></div>
+          </div>
+          <div class="partner-grid">
+            <div class="partner-card"><span class="partner-label">TERMINAL INVESTMENT LIMITED</span><h3>70 terminals worldwide</h3><p>Through Terminal Investment Limited (TIL), MSC operates 70 terminals worldwide, including four in Africa:</p><ul class="location-list"><li>Lomé</li><li>San Pedro</li><li>Lagos</li><li>Tangier</li></ul></div>
+            <div class="partner-card"><span class="partner-label">MEDLOG</span><h3>Logistics in 80+ countries</h3><p>MEDLOG operates logistics services in over 80 countries.</p></div>
+          </div>
+          <p class="mapping-gap-note">The mapping mentions MSC board members and logos, but the supplied Section I does not identify MSC board members or include an MSC logo. None have been added here.</p>
+          <p class="source-caption">All figures and descriptions on this page are reproduced as stated in the source booklet; no reporting date is provided there.</p>
+        </div>
+      </article>
+
+      <article class="page chapter-page" id="section-5" aria-labelledby="section-5-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">TOPIC 05 · WHAT WE DO</p><h1 id="section-5-title">Solutions that keep Africa moving</h1>
+          <p>AGL's services span connected modes of transport, logistics expertise, port operations and rail concessions.</p>
+        </div>
+        <div class="chapter-body">
+          <div class="solutions-grid">
+            <section class="solution-card"><span class="solution-index">01</span><h2>Industrial &amp; Trading Logistics</h2><ul><li>Multimodal transport (air, sea, river, road, rail)</li><li>Customs brokerage and consulting</li><li>Contract logistics</li><li>Industrial projects</li><li>4PL supply chain solutions</li><li>Vendor Managed Inventory (VMI)</li></ul></section>
+            <section class="solution-card"><span class="solution-index">02</span><h2>Shipping Lines &amp; Tramping</h2><ul><li>Shipping agency services</li><li>Operational and commercial representation</li><li>Cargo handling and associated services</li><li>Dry ports and logistics platforms</li><li>Maritime brokerage</li><li>Shipyards</li></ul></section>
+            <section class="solution-card"><span class="solution-index">03</span><h2>Port Terminals</h2><ul><li>Container terminals</li><li>RoRo and automotive terminals</li><li>River terminals</li><li>Port infrastructure development</li><li>Port contract management</li></ul></section>
+            <section class="solution-card"><span class="solution-index">04</span><h2>Rail Concessions</h2><ul><li>Passenger and freight services</li><li>Rail freight solutions</li><li>Infrastructure maintenance and rehabilitation</li><li>Rolling stock management and maintenance</li></ul></section>
+          </div>
+          <div class="chapter-subhead"><div><p class="eyebrow">OUR NETWORK</p><h2>Connected across regions</h2></div><p>Network and key figures as presented in the source booklet.</p></div>
+          <div class="network-panel">
+            <img src="assets/images/rail-freight.jpg" alt="Freight train crossing a rural landscape">
+            <div class="network-stats">
+              <div><strong>250</strong><span>subsidiaries</span></div><div><strong>50</strong><span>countries</span></div>
+              <div><strong>22</strong><span>port concessions</span></div><div><strong>247</strong><span>warehouses / CFS sites</span></div>
+              <div><strong>900,000 m²</strong><span>warehouse / CFS area</span></div><div><strong>23,000</strong><span>employees</span></div>
+              <div><strong>2</strong><span>rail concessions</span></div><div><strong>66</strong><span>dry ports</span></div>
+              <div><strong>4,800</strong><span>road vehicles</span></div>
+            </div>
+          </div>
+          <p class="source-caption figures-note">The source booklet gives different AGL figures in its group overview (24,000 employees across 51 countries) and network key figures (23,000 employees across 50 countries). Both sets are retained as written; confirm the preferred figures with the content owner.</p>
+          <p class="mapping-gap-note">The mapping recommends short videos for the service lines. No approved service-line videos were supplied; the clickable cards and available AGL photographs are used instead.</p>
+          <section class="yiri-card"><img src="assets/images/community.jpg" alt="Community members gathered outdoors"><div><p class="eyebrow">INNOVATION · ABIDJAN</p><h2>Meet the Yiri Center by AGL</h2><p>Opened in 2024, the Yiri Center is dedicated to innovation and accelerating African start-ups to address the company's internal challenges and those of its clients. By fostering creativity and supporting entrepreneurs, Yiri serves as a driving force for innovative technological solutions.</p><p>The center aims to transform ideas into concrete projects, contributing to the growth of the continent's entrepreneurial ecosystem.</p></div></section>
+        </div>
+      </article>
+
+      <article class="page chapter-page" id="section-6" aria-labelledby="section-6-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">TOPIC 06 · HOW WE WORK</p><h1 id="section-6-title">Four values. One shared compass.</h1>
+          <p>Our values shape our actions, decisions and everyday relationships.</p>
+        </div>
+        <div class="chapter-body">
+          <p class="values-intro">Africa Global Logistics aims to play a leading role in the transformation of the African continent. Our values embody our culture and vision of work, creating a shared framework within which everyone can grow, innovate and contribute actively to our mission. By sharing them from day one, we want to give you the keys to understand our mindset and help you find your place within the group.</p>
+          <div class="value-grid values-detail-grid">
+            <details class="value-detail"><summary><span class="value-index">01</span><span><strong>Humility</strong><small>Listen. Respect. Be exemplary.</small></span><span class="detail-plus" aria-hidden="true">+</span></summary><p>In the face of the changes the world is going through, we act with humility every day to provide useful solutions to our clients. Our business is at the heart of daily life in Africa and requires us to listen closely to our environment. In their conduct, our employees must be role models of humility and respect, in line with our Code of Ethics.</p></details>
+            <details class="value-detail"><summary><span class="value-index">02</span><span><strong>Passion for Entrepreneurship</strong><small>Innovate. Build. Invest.</small></span><span class="detail-plus" aria-hidden="true">+</span></summary><p>AGL's network was built by dedicated and committed women and men. At AGL, we innovate, build, and invest in the development of the logistics profession we are so passionate about.</p></details>
+            <details class="value-detail"><summary><span class="value-index">03</span><span><strong>Agility</strong><small>Adapt. Find solutions. Earn trust.</small></span><span class="detail-plus" aria-hidden="true">+</span></summary><p>To meet the expectations of our clients and partners, we commit to adapting our responses to the challenges faced by each stakeholder. We seek the most innovative solutions to navigate change, while upholding safety and environmental standards. Our goal is to earn the trust of our clients and partners.</p></details>
+            <details class="value-detail"><summary><span class="value-index">04</span><span><strong>Solidarity</strong><small>Belong. Share. Support.</small></span><span class="detail-plus" aria-hidden="true">+</span></summary><p>The diversity within our teams finds its unity in a shared sense of pride and belonging. It allows us, through our policies, to contribute to the full development of our employees, to share the value we create with the communities surrounding our operations, and with the countries in which we operate.</p></details>
+          </div>
+          <div class="values-banner"><img src="assets/images/agl-team.jpg" alt="Colleagues collaborating as a team"><p>Our values are more than words. They are the way we move forward, together.</p></div>
+        </div>
+      </article>
+
+      <article class="page chapter-page" id="section-7" aria-labelledby="section-7-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">TOPIC 07 · OUR DISTINCTIVE STORY</p><h1 id="section-7-title">What makes us different</h1>
+          <p>Our differentiators should be supported by approved evidence and reviewed by the relevant contributors.</p>
+        </div>
+        <div class="chapter-body">
+          <div class="placeholder-panel">
+            <span class="placeholder-badge">CONTENT TO BE COMPLETED</span>
+            <h2>Help us tell this story accurately.</h2>
+            <p>The source booklet does not yet include approved differentiators or supporting evidence. This section is intentionally left open rather than filled with unverified claims.</p>
+            <div class="placeholder-details">
+              <div><span class="detail-label">Primary contributors listed in the source</span><strong>Christian, Yedidya, and Emery</strong></div>
+              <div><span class="detail-label">Support</span><strong>Other listed contributors and service-line owners</strong></div>
+              <div><span class="detail-label">Editorial direction</span><strong>Add approved, substantiated differentiators; avoid unsupported claims and repetition of Section 05.</strong></div>
+            </div>
+            <p class="mapping-suggestion"><strong>Topics suggested by the content mapping:</strong> HR ambitions in AGL, including career pathways and talent development. These topics need validated HR content and evidence before they can be described as AGL programs or commitments.</p>
+            <p class="owner-note">Organizational input required: validate the differentiators and evidence before publishing this section as complete.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="page chapter-page" id="section-8" aria-labelledby="section-8-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">TOPIC 08 · PEOPLE &amp; LEADERSHIP</p><h1 id="section-8-title">Meet the leadership team</h1>
+          <p>Explore the names and roles listed in the source booklet. The directory is grouped as provided; it does not imply reporting relationships.</p>
+        </div>
+        <div class="chapter-body">
+          <div class="directory-toolbar"><p>Choose a person to view their role.</p><div class="toolbar-actions"><button class="small-button" type="button" data-expand="leadership-list">Expand all</button><button class="small-button" type="button" data-collapse="leadership-list">Collapse all</button></div></div>
+          <p class="mapping-gap-note">The mapping recommends profile photos. No verified portraits linked to these names were supplied; the directory therefore uses text-only profiles.</p>
+          <div id="leadership-list">
+          <div class="leadership-group">
+            <h2>Group leadership</h2>
+            <div class="leader-grid">
+              <details class="leader-card"><summary><span class="leader-initials">PL</span><span class="leader-name">P. Labonne</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>Chairman</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">ON</span><span class="leader-name">O. Noray</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, Ports</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">SL</span><span class="leader-name">S. de Saint Louvent</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, Logistics and Maritime Transport</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">MD</span><span class="leader-name">M. Diop</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>Deputy CEO, Africa</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">EM</span><span class="leader-name">E. Melet</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, International Logistics and Rail</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">SB</span><span class="leader-name">S. Beuque</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, Drive 2030</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">GR</span><span class="leader-name">G. Risterucci</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>Chief Commercial Officer</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">PB</span><span class="leader-name">P. Balzing</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>Chief Financial Officer</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">SC</span><span class="leader-name">S. Collet Manent</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>Chief Information Officer</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">KK</span><span class="leader-name">K. Komara</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>Director of Communications and Sponsorship</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">VG</span><span class="leader-name">V. Galindo</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>Director of Human Resources</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">PR</span><span class="leader-name">P.A. Rohan</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>Director of Legal Affairs and Insurance</p></details>
+            </div>
+          </div>
+          <div class="leadership-group region-group">
+            <h2>Africa regions</h2>
+            <div class="leader-grid">
+              <details class="leader-card"><summary><span class="leader-initials">AC</span><span class="leader-name">A.R. Cisse</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, Cote d'Ivoire Region</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">SA</span><span class="leader-name">S. Agnero</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, Gulf of Guinea Region</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">TS</span><span class="leader-name">T. Stenning</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, SAREG Region</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">JR</span><span class="leader-name">J. Reynard</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, EAREG Region</p></details>
+              <details class="leader-card"><summary><span class="leader-initials">CP</span><span class="leader-name">C. Pujalte</span><span class="leader-plus" aria-hidden="true">+</span></summary><p>CEO, Congo Region</p></details>
+            </div>
+          </div>
+          </div>
+          <p class="source-caption">Names and titles are reproduced from the source booklet and may require confirmation before organizational distribution.</p>
+        </div>
+      </article>
+
+      <article class="page chapter-page" id="section-9" aria-labelledby="section-9-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">TOPIC 09 · REFLECT &amp; RECALL</p><h1 id="section-9-title">What have you discovered?</h1>
+          <p>A short, optional check-in based only on facts in this booklet.</p>
+        </div>
+        <div class="chapter-body">
+          <div class="quiz-note"><strong>Draft for review</strong><span>Questions below are derived from Section I. The source asks the L&amp;D Team and section content owners to review the knowledge check; obtain their approval before treating it as an official assessment.</span></div>
+          <form id="knowledge-check" class="quiz-form">
+            <fieldset class="quiz-question" data-answer="b">
+              <legend><span>01</span> What is AGL's mission, as stated in the booklet?</legend>
+              <label><input type="radio" name="q1" value="a"><span>To operate the world's leading shipping company.</span></label><label><input type="radio" name="q1" value="b"><span>To be a leading logistics and transportation company in Africa, supporting African territories with innovative, sustainable and inclusive logistics solutions.</span></label><label><input type="radio" name="q1" value="c"><span>To provide logistics services in 80 countries.</span></label>
+              <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+            <fieldset class="quiz-question" data-answer="b">
+              <legend><span>02</span> In which year was the Africa Global Logistics (AGL) brand created?</legend>
+              <label><input type="radio" name="q2" value="a"><span>2008</span></label><label><input type="radio" name="q2" value="b"><span>2023</span></label><label><input type="radio" name="q2" value="c"><span>1998</span></label>
+              <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+            <fieldset class="quiz-question" data-answer="a">
+              <legend><span>03</span> Since which year has AGL been part of the MSC Group?</legend>
+              <label><input type="radio" name="q3" value="a"><span>2022</span></label><label><input type="radio" name="q3" value="b"><span>2023</span></label><label><input type="radio" name="q3" value="c"><span>2008</span></label>
+              <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+            <fieldset class="quiz-question" data-answer="c">
+              <legend><span>04</span> Which modes of transport are included in AGL's multimodal transport offer?</legend>
+              <label><input type="radio" name="q4" value="a"><span>Air, sea and road only</span></label><label><input type="radio" name="q4" value="b"><span>Sea, road and rail only</span></label><label><input type="radio" name="q4" value="c"><span>Air, sea, river, road and rail</span></label>
+              <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+            <fieldset class="quiz-question" data-answer="c">
+              <legend><span>05</span> Which of these is one of AGL's four core values?</legend>
+              <label><input type="radio" name="q5" value="a"><span>Speed</span></label><label><input type="radio" name="q5" value="b"><span>Competition</span></label><label><input type="radio" name="q5" value="c"><span>Solidarity</span></label>
+              <p class="quiz-feedback" aria-live="polite"></p>
+            </fieldset>
+            <div class="quiz-actions"><button class="button button-primary" type="submit">Check my answers</button><button class="text-button" type="reset">Try again</button><p id="quiz-score" aria-live="polite"></p></div>
+          </form>
+          <aside class="quiz-owner"><strong>Source review requested:</strong> The source names the L&amp;D Team as primary owner, with Section I content owners supporting factual review.</aside>
+        </div>
+      </article>
+
+          <section class="page aec-page" id="aec" aria-labelledby="aec-title" hidden tabindex="-1">
+            <div class="aec-hero">
+              <img src="assets/images/aec-img_3957.jpg" alt="AGL Expertise Center Kigali entrance">
+              <div class="aec-hero-shade"></div>
+              <div class="aec-hero-copy">
+                <p class="eyebrow hero-eyebrow">SECTION II · WELCOME TO YOUR WORKPLACE</p>
+                <h1 id="aec-title">AGL Expertise Center Kigali</h1>
+                <p>A strategic, multidisciplinary hub supporting AGL operations across Africa.</p>
+              </div>
+            </div>
+
+            <div class="aec-body">
+              <section class="aec-section" aria-labelledby="aec-welcome-title">
+                <div class="aec-section-heading">
+                  <p class="eyebrow">WELCOME TO AEC KIGALI</p>
+                  <h2 id="aec-welcome-title">Where expertise connects the Group</h2>
+                </div>
+                <div class="aec-intro-grid">
+                  <div class="aec-intro-copy">
+                    <p>The AGL Expertise Center is a strategic and multidisciplinary hub designed to support all operations across the continent.</p>
+                    <p>The AEC acts as an operational extension of AGL headquarters. It remains closely connected to local operations across Africa while bringing specialist expertise and shared services to the Group.</p>
+                    <blockquote>Operationally managed from headquarters, while staying close to the realities of local operations.</blockquote>
+                  </div>
+                  <figure class="aec-feature-photo">
+                    <img src="assets/images/aec-img_3956.jpg" alt="AEC Kigali office space with colleagues at work">
+                    <figcaption>Inside the AEC Kigali workplace</figcaption>
+                  </figure>
+                </div>
+              </section>
+
+              <section class="aec-section" aria-labelledby="aec-identity-title">
+                <div class="aec-section-heading">
+                  <p class="eyebrow">WHO WE ARE</p>
+                  <h2 id="aec-identity-title">A pan-African expertise platform</h2>
+                </div>
+                <div class="aec-identity-grid">
+                  <article class="aec-info-card">
+                    <span class="aec-card-index">01</span>
+                    <h3>Our purpose</h3>
+                    <p>Coordinate specialized capabilities and shared services that support AGL headquarters and operations across 55 countries.</p>
+                  </article>
+                  <article class="aec-info-card">
+                    <span class="aec-card-index">02</span>
+                    <h3>Our scope</h3>
+                    <p>Support the Group through multidisciplinary departments serving headquarters and subsidiaries, with interfaces designed for pan-African collaboration.</p>
+                  </article>
+                  <article class="aec-info-card">
+                    <span class="aec-card-index">03</span>
+                    <h3>Our position</h3>
+                    <p>Extend the corporate structure from Kigali while remaining connected to country teams and operational business units.</p>
+                  </article>
+                </div>
+                <p class="aec-source-note"><strong>Organizational detail to confirm:</strong> the approved AEC organigram, reporting lines, management names and titles were not included in the source document.</p>
+              </section>
+
+              <section class="aec-section" aria-labelledby="aec-values-title">
+                <div class="aec-section-heading">
+                  <p class="eyebrow">OUR CORE VALUES</p>
+                  <h2 id="aec-values-title">The AGL compass, lived in Kigali</h2>
+                </div>
+                <div class="aec-values-grid">
+                  <details class="aec-value-card">
+                    <summary><span>01</span><strong>Humility</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <p>Listen closely to colleagues and local realities. Be respectful, approachable and exemplary in daily conduct.</p>
+                  </details>
+                  <details class="aec-value-card">
+                    <summary><span>02</span><strong>Passion for Entrepreneurship</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <p>Take initiative, look for practical improvements and contribute to solutions that help the Group move forward.</p>
+                  </details>
+                  <details class="aec-value-card">
+                    <summary><span>03</span><strong>Agility</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <p>Adapt quickly to operational needs, propose innovative options and uphold safety and environmental standards.</p>
+                  </details>
+                  <details class="aec-value-card">
+                    <summary><span>04</span><strong>Solidarity</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <p>Work across teams and cultures, share knowledge and support colleagues and the communities around our operations.</p>
+                  </details>
+                </div>
+              </section>
+
+              <section class="aec-section" aria-labelledby="aec-services-title">
+                <div class="aec-section-heading">
+                  <p class="eyebrow">OUR EXPERTISE</p>
+                  <h2 id="aec-services-title">Specialized services for the AGL network</h2>
+                  <p>Explore the areas currently described in the source material.</p>
+                </div>
+                <div class="aec-service-grid">
+                  <details class="aec-service-card" open>
+                    <summary><span class="aec-service-icon">HR</span><strong>Recruitment Factory</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p><strong>Mission:</strong> Secure critical capabilities and leadership talent needed to sustain AGL’s competitive advantage across 55 countries.</p>
+                      <p><strong>Impact:</strong> Support operational excellence and growth by securing the right talent at the right time.</p>
+                      <p>Services include full and mass recruitment, sourcing, resume screening, phone prequalification, interviews, personality testing (SOSIE), workshops and training delivery.</p>
+                    </div>
+                  </details>
+                  <details class="aec-service-card">
+                    <summary><span class="aec-service-icon">VS</span><strong>Video Studio</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p>Part of Communications, the Studio provides editing, post-production, storytelling and production coordination for AGL headquarters and subsidiaries.</p>
+                      <p>It centralizes workflows, coordinates external partners with country communication teams, and ensures content follows Group identity and editorial standards.</p>
+                    </div>
+                  </details>
+                  <details class="aec-service-card">
+                    <summary><span class="aec-service-icon">QH</span><strong>QHSE &amp; CSR</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p>The shared service centre provides centralized expertise to AGL entities across Africa, helping operations remain safe, sustainable, efficient and compliant.</p>
+                      <p>Support includes audits, inspections, continuous improvement, certification, training, coaching and ESG objectives.</p>
+                    </div>
+                  </details>
+                  <details class="aec-service-card">
+                    <summary><span class="aec-service-icon">IN</span><strong>Legal &amp; Insurance</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p>The Insurance Team supports headquarters and subsidiaries in identifying, transferring and monitoring insurable risks, coordinating Group programmes and local policies, and following claims and coverage.</p>
+                      <p>Approved detailed legal and insurance service descriptions and the coordinating lead require confirmation.</p>
+                    </div>
+                  </details>
+                  <details class="aec-service-card">
+                    <summary><span class="aec-service-icon">SM</span><strong>Sales &amp; Marketing</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p>The department supports commercial teams through analysis, data, marketing, solution design and customer care. Headquarters defines priorities and standards; the AEC organizes resources and delivers.</p>
+                      <p>Support includes market insights, dashboards, solution design and consistent customer interaction across the network. Subsidiary services are planned for opening in 2027.</p>
+                    </div>
+                  </details>
+                  <details class="aec-service-card">
+                    <summary><span class="aec-service-icon">IF</span><strong>IT &amp; Finance</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p>Finance transformation and modernization focus on governance, harmonized processes, reliable data, internal controls and data-driven decisions.</p>
+                      <p><strong>Applications:</strong> SAP S/4HANA, Esker, and Neofı. <strong>Objectives:</strong> deployment, application support and maintenance, business support, and change management.</p>
+                    </div>
+                  </details>
+                  <details class="aec-service-card">
+                    <summary><span class="aec-service-icon">IT</span><strong>IT Department</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p>Service catalogue and coordinating lead have been requested but have not been approved in the available source.</p>
+                    </div>
+                  </details>
+                  <details class="aec-service-card">
+                    <summary><span class="aec-service-icon">IC</span><strong>Compliance &amp; Internal Control</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p>Detailed service descriptions and coordinating leads require approved organizational input.</p>
+                    </div>
+                  </details>
+                  <details class="aec-service-card">
+                    <summary><span class="aec-service-icon">BO</span><strong>Tax &amp; Backup Office</strong><span class="aec-plus" aria-hidden="true">+</span></summary>
+                    <div>
+                      <p>Tax documentation and backup office scope require approved descriptions and role confirmation before publication.</p>
+                    </div>
+                  </details>
+                </div>
+              </section>
+
+              <section class="aec-section" aria-labelledby="aec-workplace-title">
+                <div class="aec-section-heading">
+                  <p class="eyebrow">OUR WORKPLACE AND PEOPLE</p>
+                  <h2 id="aec-workplace-title">A modern workspace in Kigali</h2>
+                </div>
+                <div class="aec-gallery">
+                  <figure class="aec-gallery-feature"><img src="assets/images/aec-img_3955.jpg" alt="AEC Kigali corridor and open office"><figcaption>A bright, connected workspace</figcaption></figure>
+                  <figure><img src="assets/images/aec-img_3953.jpg" alt="AGL Expertise Center Kigali entrance and reception"><figcaption>AEC Kigali entrance</figcaption></figure>
+                  <figure><img src="assets/images/aec-img_3956.jpg" alt="AEC Kigali team working in the open office"><figcaption>Everyday collaboration</figcaption></figure>
+                </div>
+              </section>
+
+              <aside class="aec-source-note aec-final-note">
+                <strong>Information pending organizational review:</strong> approved organigram and reporting lines, management names and titles, IT department catalogue, compliance and internal control catalogue, tax service detail, and backup office scope.
+              </aside>
+            </div>
+          </section>
+
+      <section class="page chapter-page" id="resources" aria-labelledby="resources-title" hidden tabindex="-1">
+        <div class="chapter-heading">
+          <p class="eyebrow">QUICK ACCESS · SOURCE MATERIALS</p><h1 id="resources-title">Resource centre</h1>
+          <p>Return to the source documents and visual templates used to prepare this experience.</p>
+        </div>
+        <div class="chapter-body">
+          <div class="resource-grid">
+            <a class="resource-card" href="../Onboarding%20Booklet%20%20_SEction%20I.docx"><span class="resource-type">SOURCE DOCUMENT</span><h2>Onboarding Booklet — Section I</h2><p>The source booklet used for the content in this experience.</p><span class="resource-action">Open document <span aria-hidden="true">↗</span></span></a>
+            <a class="resource-card" href="../Section%20II.docx"><span class="resource-type">SOURCE DOCUMENT</span><h2>Onboarding — Section II</h2><p>The source material used for the AGL Expertise Center Kigali page.</p><span class="resource-action">Open document <span aria-hidden="true">↗</span></span></a>
+            <a class="resource-card" href="../Onboarding%20-Content%20Mapping.docx"><span class="resource-type">CONTENT MAPPING</span><h2>Onboarding — Content Mapping</h2><p>Reviewed for Sections 1 and 2. Section 3 remains outside this update.</p><span class="resource-action">Open document <span aria-hidden="true">↗</span></span></a>
+            <a class="resource-card" href="../Corporate/AGL_CORPORATE%20PPT%20Template.pptx"><span class="resource-type">VISUAL TEMPLATE</span><h2>AGL Corporate PowerPoint Template</h2><p>Organizational imagery and logo assets used in this booklet.</p><span class="resource-action">Open template <span aria-hidden="true">↗</span></span></a>
+            <a class="resource-card" href="../Corporate/AGL%20-%20PPT%20Template_EN%20inside.pptx"><span class="resource-type">VISUAL TEMPLATE</span><h2>AGL PPT Template — EN inside</h2><p>Additional AGL presentation template provided in the workspace.</p><span class="resource-action">Open template <span aria-hidden="true">↗</span></span></a>
+            <div class="resource-card resource-card-unavailable"><span class="resource-type">REFERENCED RESOURCE</span><h2>AGL Code of Ethics</h2><p>Referenced in the welcome message. A copy of the Code of Ethics was not included in the available workspace materials.</p><span class="resource-action">Not available in this workspace</span></div>
+          </div>
+          <p class="resource-help">These files are linked relative to this booklet folder. If a link does not open, locate the source file in the parent workspace folder.</p>
+        </div>
+      </section>
+
+      <div class="chapter-controls" aria-label="Section navigation">
+        <button id="previous-section" class="small-button" type="button"><span aria-hidden="true">←</span> Previous</button>
+        <span id="chapter-position">Welcome</span>
+        <button id="next-section" class="small-button" type="button">Next <span aria-hidden="true">→</span></button>
+      </div>
+      <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">↑</button>
+    </main>
+  </div>
+</body>
+</html>
