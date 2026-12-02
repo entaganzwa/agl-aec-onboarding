@@ -140,6 +140,9 @@ kbd { flex: 0 0 auto; padding: 1px 5px; border: 1px solid #dfe4e8; border-radius
 .chapter-hero-copy p:last-child { margin-bottom: 0; color: rgba(255,255,255,.85); }
 .letter-meta { display: flex; justify-content: space-between; gap: 20px; padding: 28px 0 15px; border-bottom: 1px solid var(--line); color: var(--navy); font-size: 14px; font-weight: 700; }
 .letter-meta span:last-child { color: var(--muted); font-weight: 500; text-align: right; }
+.letter-author { display: flex; align-items: center; gap: 12px; }
+.letter-author img { width: 56px; height: 56px; flex: 0 0 56px; border: 2px solid white; border-radius: 50%; object-fit: cover; box-shadow: 0 2px 8px rgba(13,37,55,.16); }
+.letter-meta .letter-author > span { line-height: 1.4; text-align: left; }
 .letter-body { max-width: 790px; margin: 20px auto 0; }
 .letter-body p { margin-bottom: 14px; color: #495963; font-size: 16px; }
 .value-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
