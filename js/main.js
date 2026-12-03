@@ -5,7 +5,8 @@
     "section-1", "section-2", "section-3", "section-4", "section-5",
     "section-6", "section-7", "section-8", "section-9"
   ];
-  const pages = ["home", ...sectionIds, "aec", "resources"];
+  const learningPages = [...sectionIds, "aec", "onboarding"];
+  const pages = ["home", ...learningPages, "resources"];
   const pageTitles = {
     home: "Welcome",
     "section-1": "Welcome remarks",
@@ -18,6 +19,7 @@
     "section-8": "Key people",
     "section-9": "Knowledge check",
     aec: "AGL Expertise Center Kigali",
+    onboarding: "Onboarding pathway",
     resources: "Resource centre"
   };
   const storageKeys = {
@@ -61,13 +63,15 @@
 
   function updateProgress() {
     const count = state.visited.size;
-    const percent = Math.round((count / sectionIds.length) * 100);
-    document.getElementById("progress-count").textContent = `${count} / ${sectionIds.length}`;
+    const percent = Math.round((count / learningPages.length) * 100);
+    document.getElementById("progress-count").textContent = `${count} / ${learningPages.length}`;
     document.getElementById("progress-fill").style.width = `${percent}%`;
-    document.querySelector(".progress-track").setAttribute("aria-valuenow", String(count));
+    const progressTrack = document.querySelector(".progress-track");
+    progressTrack.setAttribute("aria-valuemax", String(learningPages.length));
+    progressTrack.setAttribute("aria-valuenow", String(count));
     document.getElementById("progress-message").textContent =
-      count === sectionIds.length ? "You've explored every topic in Section 1." : "Your progress is saved on this device.";
-    sectionIds.forEach((id) => {
+      count === learningPages.length ? "You've explored all three sections." : "Your progress is saved on this device.";
+    learningPages.forEach((id) => {
       const button = document.querySelector(`.nav-link[data-page="${id}"]`);
       if (button) button.classList.toggle("is-visited", state.visited.has(id));
     });
@@ -83,14 +87,13 @@
       else button.removeAttribute("aria-current");
     });
     document.getElementById("breadcrumb-current").textContent = pageTitles[id];
-    const index = sectionIds.indexOf(id);
+    const index = learningPages.indexOf(id);
     document.getElementById("chapter-position").textContent =
-      index >= 0 ? `Topic ${index + 1} of ${sectionIds.length}` : pageTitles[id];
-    const sequentialPages = [...sectionIds, "aec"];
-    const sequenceIndex = sequentialPages.indexOf(id);
+      index >= 0 ? `Topic ${index + 1} of ${learningPages.length}` : pageTitles[id];
+    const sequenceIndex = index;
     document.getElementById("previous-section").disabled = id === "home" || sequenceIndex <= 0;
-    document.getElementById("next-section").disabled = id !== "home" && (sequenceIndex < 0 || sequenceIndex === sequentialPages.length - 1);
-    if (sectionIds.includes(id)) {
+    document.getElementById("next-section").disabled = id !== "home" && (sequenceIndex < 0 || sequenceIndex === learningPages.length - 1);
+    if (learningPages.includes(id)) {
       state.visited.add(id);
       writeStored(storageKeys.visited, [...state.visited]);
       updateProgress();
@@ -136,7 +139,7 @@
     }
     const title = document.createElement("p");
     title.className = "search-result-title";
-    const searchableIds = [...sectionIds, "aec"];
+    const searchableIds = learningPages;
     const matches = searchableIds.filter((id) =>
       document.getElementById(id).innerText.toLowerCase().includes(term.toLowerCase())
     );
@@ -170,7 +173,7 @@
 
   function restoreState() {
     const visited = readStored(storageKeys.visited, []);
-    if (Array.isArray(visited)) state.visited = new Set(visited.filter((id) => sectionIds.includes(id)));
+    if (Array.isArray(visited)) state.visited = new Set(visited.filter((id) => learningPages.includes(id)));
     const checklist = readStored(storageKeys.checklist, {});
     if (checklist && typeof checklist === "object" && !Array.isArray(checklist)) state.checklist = checklist;
     document.querySelectorAll("[data-check]").forEach((input) => {
@@ -184,26 +187,29 @@
   }
 
   document.addEventListener("click", (event) => {
+    const scrollButton = event.target.closest("[data-scroll-target]");
+    if (scrollButton) {
+      const target = document.getElementById(scrollButton.dataset.scrollTarget);
+      if (target) target.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth", block: "start" });
+    }
     const button = event.target.closest("[data-page]");
     if (button) navigate(button.dataset.page);
     if (!event.target.closest(".search-box, .search-results")) closeSearch();
   });
 
   document.getElementById("previous-section").addEventListener("click", () => {
-    const sequentialPages = [...sectionIds, "aec"];
     const id = window.location.hash.slice(1) || "home";
-    const index = sequentialPages.indexOf(id);
-    if (index > 0) navigate(sequentialPages[index - 1]);
+    const index = learningPages.indexOf(id);
+    if (index > 0) navigate(learningPages[index - 1]);
   });
   document.getElementById("next-section").addEventListener("click", () => {
     const id = window.location.hash.slice(1);
-    const sequentialPages = [...sectionIds, "aec"];
     if (!id) {
-      navigate(sequentialPages[0]);
+      navigate(learningPages[0]);
       return;
     }
-    const index = sequentialPages.indexOf(id);
-    if (index >= 0 && index < sequentialPages.length - 1) navigate(sequentialPages[index + 1]);
+    const index = learningPages.indexOf(id);
+    if (index >= 0 && index < learningPages.length - 1) navigate(learningPages[index + 1]);
   });
 
   document.querySelectorAll("[data-expand]").forEach((button) => {

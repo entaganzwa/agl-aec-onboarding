@@ -18,13 +18,15 @@ Visited-section progress and the personal reading checklist are stored in the br
 
 ## Content and review notes
 
-This booklet covers Section 1, “Welcome to Africa Global Logistics (AGL),” and Section 2, “AGL Expertise Center Kigali.” The AEC page uses validated content from `Section II.docx` and authentic photographs from `AEC Photos`. Section 3 (Onboarding Pathway) remains outside this update.
+This booklet integrates Section I, “Welcome to Africa Global Logistics (AGL),” Section II, “AGL Expertise Center Kigali,” and Section III, “Onboarding Pathway.” Section III includes pre-arrival preparation, Day 1 orientation, business onboarding, integration check-ins, mandatory training details, and the proposed new-joiner town hall. AEC service catalogues and the key-people portraits use source content and images supplied in the workspace.
 
-The differentiators section remains visibly marked for organizational input. The mapping suggests career pathways and talent development, but the source contains no validated program details or evidence. The knowledge check is a draft based only on source facts; the source names the L&D Team and Section I content owners for review. The leadership directory preserves the supplied group / Africa Regions headings and does not infer a reporting hierarchy. A portrait of Vincent GALINDO is included with his welcome message; no approved portraits for the leadership directory or welcome video and service-line videos were supplied.
+The differentiators section remains visibly marked for organizational input. The mapping suggests career pathways and talent development, but the source contains no validated program details or evidence. The knowledge check is a draft based only on source facts; the source names the L&D Team and Section I content owners for review. The leadership directory preserves the supplied group / Africa Regions headings and does not infer a reporting hierarchy. A portrait of Vincent GALINDO accompanies his welcome message; the supplied group photo is cropped into portraits for the leadership profiles. The welcome video and service-line videos were not supplied.
+
+The proposed Day 1 agenda and monthly town hall are presented as proposals from the mapping; confirm timings and delivery locally. Mandatory-training details reflect the source table and should be confirmed with the relevant owners before rollout. The source does not include an approved AEC organigram, management directory, or complete Legal, Internal Control, Tax Documentation and Backup Office service descriptions; these gaps remain identified in the booklet.
 
 The source booklet presents two different AGL headcount and country figures in separate passages. Both are retained and explicitly flagged for content-owner confirmation. It does not provide a separate vision statement or identify MSC board members. Other numerical figures are presented as they appear in the source; no reporting date is provided.
 
-The Resource Centre links to the source documents and PowerPoint templates in their original workspace locations; keep those files in place for the links to continue working.
+The Resource Centre lists source documents and templates for reference; they are not bundled with or linked from the public site. Contact the onboarding coordinator for the approved workspace location.
 
 ## Updating
 
