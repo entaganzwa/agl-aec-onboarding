@@ -187,6 +187,14 @@
   }
 
   document.addEventListener("click", (event) => {
+    const flipCard = event.target.closest(".purpose-flip-card");
+    if (flipCard) {
+      const flipped = flipCard.getAttribute("aria-pressed") !== "true";
+      flipCard.setAttribute("aria-pressed", String(flipped));
+      flipCard.setAttribute("aria-label", `${flipped ? "Show title of" : "Show explanation of"} ${flipCard.dataset.flipLabel}`);
+      flipCard.querySelector(".purpose-flip-front").setAttribute("aria-hidden", String(flipped));
+      flipCard.querySelector(".purpose-flip-back").setAttribute("aria-hidden", String(!flipped));
+    }
     const scrollButton = event.target.closest("[data-scroll-target]");
     if (scrollButton) {
       const target = document.getElementById(scrollButton.dataset.scrollTarget);

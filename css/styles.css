@@ -165,17 +165,24 @@ kbd { flex: 0 0 auto; padding: 1px 5px; border: 1px solid #dfe4e8; border-radius
 .welcome-audio a { justify-self: start; color: var(--teal); font-size: 13px; font-weight: 650; }
 
 .flashcard-instruction { margin: 0 0 12px; color: var(--muted); font-size: 13px; }
-.definition-flashcards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; }
-.definition-card { align-self: start; overflow: hidden; border: 1px solid var(--line); border-radius: 7px; background: white; }
-.definition-card summary { display: grid; min-height: 76px; grid-template-columns: 27px 1fr 16px; align-items: center; gap: 8px; padding: 12px; list-style: none; cursor: pointer; }
-.definition-card summary::-webkit-details-marker { display: none; }
-.definition-number { color: #ad9140; font-size: 12px; font-weight: 750; }
-.definition-card summary strong, .definition-card summary small { display: block; }
-.definition-card summary strong { color: var(--navy); font-size: 14px; }
-.definition-card summary small { margin-top: 3px; color: var(--muted); font-size: 11px; }
-.definition-card .detail-plus { color: var(--teal); font-size: 20px; }
-.definition-card[open] .detail-plus { transform: rotate(45deg); }
-.definition-card > p { margin: 0; padding: 0 13px 15px; color: #53636d; font-size: 13px; }
+.purpose-flip-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.purpose-flip-card { display: block; width: 100%; min-height: 245px; padding: 0; border: 0; border-radius: 10px; background: transparent; color: inherit; perspective: 1000px; text-align: left; }
+.purpose-flip-inner { position: relative; display: block; min-height: 245px; transform-style: preserve-3d; transition: transform .6s ease; }
+.purpose-flip-card[aria-pressed="true"] .purpose-flip-inner { transform: rotateY(180deg); }
+.purpose-flip-face { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 10px; overflow: hidden; padding: 25px; border: 1px solid var(--line); border-radius: 10px; backface-visibility: hidden; box-shadow: var(--shadow); }
+.purpose-flip-front { color: white; background: linear-gradient(135deg, var(--navy), #1b607d); }
+.purpose-flip-front::after { position: absolute; right: -28px; bottom: -72px; width: 190px; height: 190px; border: 1px solid rgba(255,255,255,.16); border-radius: 50%; content: ""; }
+.purpose-flip-number { color: #f0d47a; font-size: 13px; font-weight: 750; letter-spacing: .12em; }
+.purpose-flip-front strong { color: white; font-size: 26px; line-height: 1.15; }
+.purpose-flip-front small { color: rgba(255,255,255,.82); font-size: 14px; }
+.purpose-flip-hint { margin-top: 17px; color: #f0d47a; font-size: 12px; font-weight: 650; }
+.purpose-flip-back { transform: rotateY(180deg); color: #4b5c66; background: white; font-size: 15px; line-height: 1.6; }
+.purpose-flip-back-label { color: var(--navy); font-size: 19px; font-weight: 750; }
+.purpose-flip-back small { margin-top: 5px; color: var(--teal); font-size: 12px; font-weight: 650; }
+.group-fact-card { margin-top: 16px; padding: 17px 20px; border-left: 3px solid var(--gold); border-radius: 0 7px 7px 0; background: white; }
+.group-fact-label { color: var(--teal); font-size: 11px; font-weight: 750; letter-spacing: .1em; }
+.group-fact-card p { margin: 5px 0 2px; color: #53636d; font-size: 14px; }
+.group-fact-card small { color: var(--muted); font-size: 12px; }
 .chapter-split { display: grid; grid-template-columns: 1fr .85fr; gap: 35px; align-items: center; margin-top: 31px; }
 .split-copy h2 { max-width: 470px; margin-bottom: 12px; }
 .split-copy > p:not(.eyebrow):not(.source-caption) { max-width: 530px; color: #52616a; font-size: 15px; }
@@ -496,7 +503,7 @@ kbd { flex: 0 0 auto; padding: 1px 5px; border: 1px solid #dfe4e8; border-radius
   .chapter-hero-copy { padding: 25px 22px; }
   .letter-meta { flex-direction: column; gap: 5px; }
   .letter-meta span:last-child { text-align: left; }
-  .definition-flashcards { grid-template-columns: 1fr; }
+  .purpose-flip-grid { grid-template-columns: 1fr; }
   .history-banner { min-height: 160px; }
   .history-banner p { padding: 34px 20px; }
   .chapter-split { grid-template-columns: 1fr; gap: 12px; }
