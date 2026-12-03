@@ -285,6 +285,11 @@ kbd { flex: 0 0 auto; padding: 1px 5px; border: 1px solid #dfe4e8; border-radius
 .placeholder-panel .mapping-suggestion { margin: 0 0 13px; padding: 12px 14px; border-radius: 5px; color: #59646a; background: #fff; font-size: 13px; }
 .mapping-suggestion strong { color: var(--navy); }
 
+.chairman-spotlight { display: flex; width: min(440px, 100%); align-items: center; gap: 20px; margin: 20px auto 28px; padding: 19px 22px; border: 1px solid #e8d99f; border-top: 4px solid var(--gold); border-radius: 9px; background: linear-gradient(135deg, #fff, #f8f6ef); box-shadow: var(--shadow); }
+.chairman-portrait { width: 112px; height: 112px; flex: 0 0 112px; border: 3px solid white; border-radius: 50%; object-fit: cover; box-shadow: 0 3px 12px rgba(13,37,55,.16); }
+.chairman-label { display: inline-block; margin-bottom: 5px; padding: 4px 8px; border-radius: 20px; color: #715814; background: #f5edda; font-size: 11px; font-weight: 750; letter-spacing: .1em; }
+.chairman-spotlight h2 { margin: 0; font-size: 1.55rem; }
+.chairman-spotlight + .leadership-group { padding-top: 23px; border-top: 1px solid var(--line); }
 .leadership-group { margin: 15px 0 28px; }
 .leadership-group h2 { margin-bottom: 13px; font-size: 1.35rem; }
 .leader-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
@@ -534,6 +539,8 @@ kbd { flex: 0 0 auto; padding: 1px 5px; border: 1px solid #dfe4e8; border-radius
   .values-banner p { padding: 38px 23px; }
   .placeholder-details { grid-template-columns: 1fr; }
   .placeholder-details > div:last-child { grid-column: auto; }
+  .chairman-spotlight { gap: 14px; margin: 17px auto 23px; padding: 14px; }
+  .chairman-portrait { width: 88px; height: 88px; flex-basis: 88px; }
   .leader-grid { grid-template-columns: 1fr; }
   .resource-grid { grid-template-columns: 1fr; }
   .pathway-intro { font-size: 14px; }
